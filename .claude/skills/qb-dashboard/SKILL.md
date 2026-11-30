@@ -158,12 +158,16 @@ from the bank export instead.
   before treating them as interest. Real LOC interest is in neither QB nor
   the 7903 register — ask for the statement; each $1,000/mo adds $1,176/mo
   to breakeven at CM 85%.
-- As of Nov 30 2026: fixed burn $19,808/mo (payroll 12,300 + overhead
-  5,108 full-year avg + LOC principal 2,400); **cash breakeven $23,304/mo =
-  $279,656/yr = $5,378/wk = $766/cal day = $1,119/working day (250)**;
-  operating $20,480/mo. Contract book covers 82%; non-contract needed
-  ≈ $4,105/mo ≈ $197/working day. Use full-year overhead average, not
-  trailing-3 (Sep–Nov carried a $3,309 repair and a $2,336 premium).
+- **LOC interest: $2,200/mo (owner, Nov 30 2026).** Not in QB yet; include
+  it as a fixed debt cost. Recommend booking it monthly to an interest
+  expense account (not acct 113 until that account is cleaned).
+- As of Nov 30 2026: fixed burn $22,008/mo (payroll 12,300 + overhead
+  5,108 full-year avg + interest 2,200 + LOC principal 2,400); **cash
+  breakeven $25,892/mo = $310,701/yr = $5,975/wk = $851/cal day =
+  $1,243/working day (250)**; P&L $23,068/mo; operating $20,480/mo.
+  Contract book covers 74%; non-contract needed ≈ $6,692/mo ≈ $321/working
+  day. Use full-year overhead average, not trailing-3 (Sep–Nov carried a
+  $3,309 repair and a $2,336 premium).
 
 ### Bank-based P&L (owner prefers this over QB)
 - Revenue = non-transfer credits into 0514 + 0535 (deposits, Intuit/QB
