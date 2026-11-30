@@ -128,6 +128,22 @@ from the bank export instead.
   statement balance; ask for the credit limit and current statement balance
   if not in context.
 
+### Breakeven (method, recompute when asked)
+- Pull `reports_profit_and_loss` (QuickBooks Labs) with `summarize_by: Month`,
+  cash basis, YTD.
+- Fixed: payroll + payroll taxes + benefits + insurance + office/software +
+  advertising + general + meals + repairs + vehicle repairs. Variable:
+  supplies & materials, fuel, equipment rental, card fees, contract labor,
+  purchases/COGS. Debt: loan interest (normalize YTD ÷ months — QB books it
+  in lumps), LOC scheduled principal (~$2,400/mo from the bank register).
+- Use the trailing-3-month window for the cost structure (crew changed Sep
+  2026). Contribution margin = 1 − variable/revenue.
+- Report three breakevens: operating (fixed ÷ CM), P&L (+ interest), cash
+  (+ LOC principal). Show per month, week (÷4.345), calendar day (÷30.4),
+  working day (÷21.7).
+- As of Nov 30 2026: cash breakeven **$39,439/mo = $9,077/wk = $1,297/cal
+  day = $1,817/work day**; CM 79.7%; contract book covers 49%.
+
 ### Bank-based P&L (owner prefers this over QB)
 - Revenue = non-transfer credits into 0514 + 0535 (deposits, Intuit/QB
   Payments, ACH). Exclude any "Transfer From ####".
