@@ -141,8 +141,17 @@ from the bank export instead.
 - Report three breakevens: operating (fixed ÷ CM), P&L (+ interest), cash
   (+ LOC principal). Show per month, week (÷4.345), calendar day (÷30.4),
   working day (÷21.7).
-- As of Nov 30 2026: cash breakeven **$39,439/mo = $9,077/wk = $1,297/cal
-  day = $1,817/work day**; CM 79.7%; contract book covers 49%.
+- **Use the owner's stated payroll, not the QB trailing average** when they
+  give one. As of Nov 30 2026: payroll **$12,300/mo** (4 employees, 3 paid).
+- Treat project-specific crew (e.g. Nov 2026 $8,800 contract labor on a
+  $10,000 job) as variable and pair it with its revenue; exclude it from
+  the structural variable ratio. Structural VCR ≈ 15.0% (CM 85%).
+- Annualize (×12), then divide by 52 weeks, 365 calendar days, and 250
+  working days (show 260 and 230 as sensitivity).
+- As of Nov 30 2026: fixed burn $24,779/mo; **cash breakeven $29,152/mo =
+  $349,821/yr = $6,727/wk = $958/cal day = $1,399/working day (250)**;
+  operating $21,347/mo; P&L $26,328/mo. Contract book covers 66%;
+  non-contract needed ≈ $9,952/mo ≈ $478/working day.
 
 ### Bank-based P&L (owner prefers this over QB)
 - Revenue = non-transfer credits into 0514 + 0535 (deposits, Intuit/QB
