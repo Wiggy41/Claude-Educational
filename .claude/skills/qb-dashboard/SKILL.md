@@ -148,10 +148,22 @@ from the bank export instead.
   the structural variable ratio. Structural VCR ≈ 15.0% (CM 85%).
 - Annualize (×12), then divide by 52 weeks, 365 calendar days, and 250
   working days (show 260 and 230 as sensitivity).
-- As of Nov 30 2026: fixed burn $24,779/mo; **cash breakeven $29,152/mo =
-  $349,821/yr = $6,727/wk = $958/cal day = $1,399/working day (250)**;
-  operating $21,347/mo; P&L $26,328/mo. Contract book covers 66%;
-  non-contract needed ≈ $9,952/mo ≈ $478/working day.
+- **QB "Business loan interest" (acct 113) held LOC paydowns, not interest.**
+  Nov 30 2026: all 14 transactions ($46,578 YTD) were 0514→7903 transfers
+  memo'd "Principal Reduction"/"pay down". **Reclassified 14/14 to "Lines of
+  credit" (acct 50) via `transactions_reclassify_lines`** with owner approval;
+  log in `qb-dashboard-output/qb-reclass-interest-to-loc.csv`. QB YTD net
+  moved −$19,494 → +$27,084. Going forward: any 0514→7903 transfer belongs
+  to acct 50, never to 113. If new lines appear in 113, verify the memo
+  before treating them as interest. Real LOC interest is in neither QB nor
+  the 7903 register — ask for the statement; each $1,000/mo adds $1,176/mo
+  to breakeven at CM 85%.
+- As of Nov 30 2026: fixed burn $19,808/mo (payroll 12,300 + overhead
+  5,108 full-year avg + LOC principal 2,400); **cash breakeven $23,304/mo =
+  $279,656/yr = $5,378/wk = $766/cal day = $1,119/working day (250)**;
+  operating $20,480/mo. Contract book covers 82%; non-contract needed
+  ≈ $4,105/mo ≈ $197/working day. Use full-year overhead average, not
+  trailing-3 (Sep–Nov carried a $3,309 repair and a $2,336 premium).
 
 ### Bank-based P&L (owner prefers this over QB)
 - Revenue = non-transfer credits into 0514 + 0535 (deposits, Intuit/QB
